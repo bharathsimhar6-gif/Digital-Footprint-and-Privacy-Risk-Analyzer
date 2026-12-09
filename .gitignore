@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Runtime SQLite database & local auth secret
+server/data/
+
+# Environment & logs
+.env
+.env.*
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+
+# Legacy workspace template files (excluded from Digital Footprint Analyzer repo)
+aquavista_design_system.md
+home_landing_page/
+marine_life_explorer/
+ocean_depth_explorer/
+ocean_explorer/
+ocean_facts_conservation/
+public/images/
